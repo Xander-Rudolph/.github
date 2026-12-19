@@ -19,10 +19,10 @@ jobs:
     name: "Bump version with tags"
     steps:
       - name: Check out
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Check out module folder
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           token: ${{ secrets.COMMIT_TOKEN }} # TODO: Add some override here for OVERRIDE_TOKEN
           repository: "${{ github.repository_owner }}/terraform-${{ inputs.working_dir }}"
