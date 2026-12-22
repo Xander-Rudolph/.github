@@ -1,8 +1,6 @@
 name: LLM PR Review
 
 on:
-  pull_request:
-      types: [opened, synchronize]
   workflow_call:
     inputs:
       model:

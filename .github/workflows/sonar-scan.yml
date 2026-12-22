@@ -25,10 +25,10 @@ jobs:
 
     steps:
       - name: Set up JDK # SonarQube scanner requires Java
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           java-version: '17'
-          distribution: 'adopt'
+          distribution: 'temurin'
 
       - name: Configure SonarQube Project
         id: sonar-config

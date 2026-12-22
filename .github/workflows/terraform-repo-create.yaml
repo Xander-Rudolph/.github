@@ -30,7 +30,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       # This checkout is for credentials
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           token: ${{ secrets.GITHUB_TOKEN }} #TODO: Add toggle for override token
           sparse-checkout: .github
