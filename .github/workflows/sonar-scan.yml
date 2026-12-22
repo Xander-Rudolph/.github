@@ -34,7 +34,7 @@ jobs:
         id: sonar-config
         shell: pwsh
         run: |
-          $PROJECT_KEY=${{ github.repository }}
+          $PROJECT_KEY="${{ github.repository }}"
           curl -u admin:admin -X POST "http://localhost:9000/api/projects/create?name=$PROJECT_KEY&project=$PROJECT_KEY"
 
           $TOKEN=(curl -u admin:admin -X POST -d "name=$($PROJECT_KEY)_token" "http://localhost:9000/api/user_tokens/generate" | ConvertFrom-json).token
