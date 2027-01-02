@@ -82,7 +82,7 @@ jobs:
         uses: docker/setup-buildx-action@v4
           
       - name: Bake
-        uses: docker/bake-action@v6
+        uses: docker/bake-action@v7
         env:
           BUILD_VERSION: ${{ steps.sem-ver.outputs.version || steps.gitversion.outputs.GitVersion_MajorMinorPatch }}
         with:
